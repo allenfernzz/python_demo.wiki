@@ -12,3 +12,7 @@ import django
 
 pip freeze   
  pip install <package>==<version>   
+
+python  C:\Python34\Scripts\django-admin.py  startproject cookbook  
+cd cookbook  
+python manage.py runserver  
