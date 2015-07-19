@@ -7,7 +7,7 @@ Install virtualenvwrapper(https://bitbucket.org/dhellmann/virtualenvwrapper)
 
 pip install django==1.5  
   
-import django 
+import django   
  django.get_version()  
 
 
