@@ -5,3 +5,10 @@ Install pip
 Install VirtualEnv (https://virtualenv.pypa.io/en/latest/userguide.html)  
 Install virtualenvwrapper(https://bitbucket.org/dhellmann/virtualenvwrapper)  
 
+pip install django==1.5  
+  
+import django 
+ django.get_version()  
+
+
+
