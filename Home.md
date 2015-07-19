@@ -1,0 +1,7 @@
+Welcome to the python_demo wiki!
+
+Install Python 3.4
+Install pip
+Install VirtualEnv (https://virtualenv.pypa.io/en/latest/userguide.html)
+Install virtualenvwrapper(https://bitbucket.org/dhellmann/virtualenvwrapper)
+
