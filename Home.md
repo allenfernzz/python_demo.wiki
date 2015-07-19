@@ -10,5 +10,5 @@ pip install django==1.5
 import django   
  django.get_version()  
 
-
-
+pip freeze   
+ pip install <package>==<version>   
