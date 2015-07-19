@@ -16,3 +16,6 @@ pip freeze
 python  C:\Python34\Scripts\django-admin.py  startproject cookbook  
 cd cookbook  
 python manage.py runserver  
+
+
+python manage.py makemigrations
