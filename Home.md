@@ -19,3 +19,5 @@ python manage.py runserver
 
 
 python manage.py makemigrations
+
+https://github.com/audreyr/cookiecutter#python
